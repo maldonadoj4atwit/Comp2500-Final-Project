@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+
+<html lang="en">
+
+<head>
+
+  <meta charset="UTF-8" />
+
+  <title>URL Check – URL Detector</title>
+
+  <link rel="stylesheet" href="style.css" />
+
+</head>
+
+<body>
+
+  <div class="card">
+
+    <h1>URL Check</h1>
+
+    <div class="input-group">
+
+      <input
+
+        type="text"
+        id="urlInput"
+        placeholder="https://example.com"
+
+      />
+
+      <button id="scanBtn">Scan URL</button>
+
+    </div>
+
+    <div id="errorMsg"></div>
+
+    <div id="resultArea" class="result hidden">
+
+      <h3>Risk Assessment</h3>
+
+      <p>
+
+        Score: <strong id="scoreText"></strong>
+
+        <span id="riskBadge" class="badge"></span>
+
+      </p>
+
+      <ul id="findingsList"></ul>
+
+    </div>
+
+  </div>
+
+  <script src="script.js"></script>
+
+</body>
+
+</html>
